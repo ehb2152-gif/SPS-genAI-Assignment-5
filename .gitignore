@@ -1,0 +1,14 @@
+# Ignore virtual environment
+venv/
+.env
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Large Models (Too big for GitHub)
+stage1_model/
+final_rl_model/
